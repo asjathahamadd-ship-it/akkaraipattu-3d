@@ -1,0 +1,37 @@
+Akkaraipattu 3D - credits
+
+People, animals and body animations: Microsoft Rocketbox Avatar Library, https://github.com/microsoft/Microsoft-Rocketbox
+Changed for this game: resized textures, adjusted skin and hair tones, added clothing colours, converted to glTF.
+
+MIT License. Copyright (c) 2020 Microsoft
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+3D engine: three.js (MIT). Fonts: Baloo Thambi 2, Noto Sans Sinhala (SIL OFL).
+
+Live Tamil speech in the browser:
+- Model runtime: ONNX Runtime Web 1.31.1 (MIT), Copyright (c) Microsoft Corporation.
+
+Tamil voices with feeling
+- Rasa expressive Tamil speech model, AI4Bharat, IIT Madras (CC BY 4.0), https://github.com/AI4Bharat/Rasa . Used for the women's voice; weights stored in 4 bits, melody and pace adjusted.
+- Indic-TTS Tamil model, AI4Bharat, IIT Madras (MIT), https://github.com/AI4Bharat/Indic-TTS . Used for the men's voice; weights stored in 4 bits, melody and pace adjusted.
+- Vocos 22 kHz vocoder by BSC-LT and Gemelo AI, from the sherpa-onnx project; weights stored in 8 bits.
+- ONNX Runtime Web (MIT) runs the voices in the browser.
+
+Laughs, groans and gasps
+- EmoGator dataset by Fred W. Buhl (Apache License 2.0), https://github.com/fredbuhl/EmoGator . Trimmed and levelled.
+
+Walking, running, laughing, quarrelling, boxing, falling
+- CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu, created with funding from NSF EIA-0196217; BVH conversion by Bruce Hahne. Fitted to the game characters.
+
+
+Town map
+Roads, building outlines, water and places: © OpenStreetMap contributors, Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright
+The town data file (m/town.json) is made from that map and is offered under the same licence.
+Shop boards on Main Street were written as plain text after looking at public street photographs. Shop and bank names belong to their owners, who are not connected with this game. All characters, the gang and the story are invented.
+
+Recorded lines
+Made with OmniVoice by the k2-fsa / Xiaomi AI Lab Next-gen Kaldi team, https://huggingface.co/k2-fsa/OmniVoice. Code: Apache 2.0. Voice model: CC BY-NC, so these recordings are for non-commercial use only. The voices were designed by the model and are not copies of real people. The local rhythm and accent were modelled on private voice notes given by the maker of this game, after the speakers' identity was removed with OpenVoice V2 (MIT licence, https://github.com/myshell-ai/OpenVoice). None of those notes, their words or the speakers' own voices are in the game.
+
+Live chat voice
+The AI4Bharat Indic-TTS Tamil model (MIT licence), trained further for this game on the recorded lines above so that each person sounds the same everywhere. Because it learned from those lines it is also for non-commercial use only.
